@@ -1,0 +1,11 @@
+{
+  "chainId": 177,
+  "registry": "0xa6786df2cef830a79fe633e61dedc173e30d95ff",
+  "deployTx": "0x2e80bcc874f875233d3fbd51e3dc3de98445218bef287db03c2c84a02a8f0d8c",
+  "deployGasUsed": 471155,
+  "recordTxs": [
+    "0x093496cfacf097d36fa398a28e2a4ecf8d8a7390ca32954840357e6a8a3e1744",
+    "0x5ec11927f6cbb15299b56ba56adfa56f3be9579e79765eb82b2c9928e6ed4b16",
+    "0xb9d485f465c3d79e6c27471851ed9f9ae24a16fad6c44ea837976d0be8d3a398"
+  ]
+}

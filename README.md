@@ -63,12 +63,13 @@ Demo results on this deployment (full data in `deployment.json` and `demo-result
 
 ### Mainnet (chain 177)
 
-**Status: NOT YET DEPLOYED — this section will be filled in after the mainnet deploy.**
+**Status: DEPLOYED 2026-11-26.** The hackathon requires `MandateReceiptRegistry` on HSK Chain mainnet; it is live there with bytecode identical to the testnet registry above (deploy gas 471,155, matching the testnet measurement exactly), and the 3 demo receipts from the testnet run are anchored on it.
 
-The hackathon requires `MandateReceiptRegistry` on HSK Chain mainnet. The deploy is fully prepared (`agent/deploy_mainnet.py`, identical bytecode to the testnet registry above) and measured: 471,155 gas for the deploy plus ≈0.135 HSK to anchor the 3 demo receipts, ≈0.37 HSK total at the chain's 500 gwei floor. It waits only on funding the deployer (`0x926ae39e5581a930fb1710c7A313702b41Af9c4A`) with that HSK. Step-by-step status lives in `DEPLOY-MAINNET.md`.
-
-- Registry address: _to be filled in after the mainnet deploy_
-- Deploy tx: _to be filled in after the mainnet deploy_
+- Registry address: `0xa6786df2cef830a79fe633e61dedc173e30d95ff`
+- Deploy tx: `0x2e80bcc874f875233d3fbd51e3dc3de98445218bef287db03c2c84a02a8f0d8c`
+- Explorer: https://hashkey.blockscout.com/address/0xa6786df2cef830a79fe633e61dedc173e30d95ff
+- Receipt anchors: `0x093496cf…`, `0x5ec11927…`, `0xb9d485f4…` (full data in `mainnet-deployment.json`)
+- Funding path: the deployer was funded with 4.396 HSK withdrawn from Gate.io over the HashKey Chain network (5 HSK sent, 0.604 HSK fee); total mainnet spend ≈0.544 HSK, deployer keeps ≈3.85 HSK.
 
 ## Run it
 
