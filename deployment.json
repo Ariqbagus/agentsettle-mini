@@ -1,0 +1,31 @@
+{
+  "chainId": 133,
+  "rpc": "https://testnet.hsk.xyz",
+  "deployer": "0x926ae39e5581a930fb1710c7a313702b41af9c4a",
+  "buyer": "0x8c5ec83b112728f137bf766aeb27276bb805f8df",
+  "provider": "0xf7513c956bede5c9eae4d842e152dd07601a5c6f",
+  "txs": {
+    "deployRegistry": {
+      "address": "0xed5857abfe4e9152ef07ff7c68723b623a4e3404",
+      "txHash": "0x0e4f0423e1ce4cbda2706e3d214ba00c5e7f80ab9f79fc7365720008f940cfee",
+      "gasUsed": 471155
+    },
+    "deployToken": {
+      "address": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+      "txHash": "0x163fafa867b5a01c72e6a33d594cdf03b1890e8a5bc4559f39853a3d812d4e0b",
+      "gasUsed": 724688
+    },
+    "deployGateway": {
+      "address": "0x61cb229108ce8c58ad7acf44ca4588619dfc11f9",
+      "txHash": "0x32b6f46cf5bf3d17aa6b54136e72c14b656fd5a9a95db209d131094e303c54e3",
+      "gasUsed": 675018
+    },
+    "setRecorder": "0x7fe1ebdb6116e33d8e7537ec9da803e053b53df57f54e0136090b747dfb466bb",
+    "mint": "0xe48704cdcc89e91c8dba1919fcd30fe450df4b5225118f6ff464c03e09f5c3a3",
+    "fundBuyer": "0xbd2914ac77ba55af968c1174fe5e28c99c4a2ee1504f972c252fabe4ec3d7d5f",
+    "fundProvider": "0xf903a09f84c32de8afa4644b835ae2bbb06ba09c8728196bb0d0359755fe5985"
+  },
+  "registry": "0xed5857abfe4e9152ef07ff7c68723b623a4e3404",
+  "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+  "gateway": "0x61cb229108ce8c58ad7acf44ca4588619dfc11f9"
+}

@@ -1,0 +1,93 @@
+{
+  "chainId": 133,
+  "contracts": {
+    "registry": "0xed5857abfe4e9152ef07ff7c68723b623a4e3404",
+    "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+    "gateway": "0x61cb229108ce8c58ad7acf44ca4588619dfc11f9"
+  },
+  "steps": [
+    {
+      "step": "buy-1",
+      "status": 200,
+      "paid": true,
+      "tx": "0x6275143b172bb1a390dcaa6a49299b0b2a8fca291701a027a1972ecee6b9e349",
+      "priceUsd": 0.07791,
+      "priceSource": "Gate.io HSK_USDT spot ticker"
+    },
+    {
+      "step": "buy-2",
+      "status": 200,
+      "paid": true,
+      "tx": "0xf73fde6639b7f773f5fca9649ddcbe3f13577247530c5f7803fadb4b7f4a33fc",
+      "priceUsd": 0.07791,
+      "priceSource": "Gate.io HSK_USDT spot ticker"
+    },
+    {
+      "step": "buy-3",
+      "status": 200,
+      "paid": true,
+      "tx": "0x9502bffd475f2ea672915783db8ee83c467be4e6900018c58ce8d93878365e3e",
+      "priceUsd": 0.07791,
+      "priceSource": "Gate.io HSK_USDT spot ticker"
+    },
+    {
+      "step": "buy-4-over-daily-cap",
+      "status": 402,
+      "paid": false,
+      "error": "gateway rejected the mandate: amount exceeds daily cap"
+    },
+    {
+      "step": "buy-premium-over-per-tx-cap",
+      "status": 402,
+      "paid": false,
+      "error": "gateway rejected the mandate: amount exceeds per-transaction cap"
+    }
+  ],
+  "mandate": {
+    "payer": "0x8c5ec83b112728f137bf766aeb27276bb805f8df",
+    "payee": "0xf7513c956bede5c9eae4d842e152dd07601a5c6f",
+    "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+    "perTxCap": 2000000,
+    "dailyCap": 5000000,
+    "expiry": 1795658190,
+    "nonce": 15200550079290761426,
+    "resourceId": "0x387085d26e4a9cddb43a3e7f7e2661c414763df2defcb18ba5f59de58d4c176e"
+  },
+  "mandateDigest": "0x4f0cce6eb3434633ff54d7263d5012d2a7fbc49b2c115cfe8efdebfa93ee4abe",
+  "premiumMandateDigest": "0x5ba42c93724cba7f1775741a6e333e4034e9aab08df9d1a6d032dda768806f39",
+  "balances": {
+    "buyerBefore": 100000000,
+    "buyerAfter": 95500000,
+    "providerBefore": 0,
+    "providerAfter": 4500000
+  },
+  "receipts": [
+    {
+      "mandateHash": "0x4f0cce6eb3434633ff54d7263d5012d2a7fbc49b2c115cfe8efdebfa93ee4abe",
+      "payer": "0x8c5ec83b112728f137bf766aeb27276bb805f8df",
+      "payee": "0xf7513c956bede5c9eae4d842e152dd07601a5c6f",
+      "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+      "amount": 1500000,
+      "paymentRef": "0x51d711e29fa6f7dabdc095b51e2f915cea28fc59a6f0c946026a278d5fe77b0e",
+      "settledAt": 1795654600
+    },
+    {
+      "mandateHash": "0x4f0cce6eb3434633ff54d7263d5012d2a7fbc49b2c115cfe8efdebfa93ee4abe",
+      "payer": "0x8c5ec83b112728f137bf766aeb27276bb805f8df",
+      "payee": "0xf7513c956bede5c9eae4d842e152dd07601a5c6f",
+      "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+      "amount": 1500000,
+      "paymentRef": "0x1d404d2f6d98cc64e7a0d3eaafa98fd8e07a2fb6446c9760a6710f073872d918",
+      "settledAt": 1795654624
+    },
+    {
+      "mandateHash": "0x4f0cce6eb3434633ff54d7263d5012d2a7fbc49b2c115cfe8efdebfa93ee4abe",
+      "payer": "0x8c5ec83b112728f137bf766aeb27276bb805f8df",
+      "payee": "0xf7513c956bede5c9eae4d842e152dd07601a5c6f",
+      "token": "0x08cb186ea3411d328c05c1081d0714a50d8736cf",
+      "amount": 1500000,
+      "paymentRef": "0xe9dfb3a72855127137a9ed712977934200e2011e5ddef69499650c514481bb70",
+      "settledAt": 1795654638
+    }
+  ]
+}
